@@ -1,0 +1,104 @@
+{
+ "format_version": "1.12.0",
+ "minecraft:geometry": [
+  {
+   "description": {
+    "identifier": "geometry.black_sword",
+    "texture_width": 32,
+    "texture_height": 48,
+    "visible_bounds_width": 6,
+    "visible_bounds_height": 3,
+    "visible_bounds_offset": [
+     0,
+     1,
+     0
+    ]
+   },
+   "bones": [
+    {
+     "name": "root",
+     "pivot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "sword",
+     "pivot": [
+      0,
+      16,
+      0
+     ],
+     "parent": "root",
+     "cubes": [
+      {
+       "origin": [
+        -1,
+        4,
+        -0.5
+       ],
+       "size": [
+        2,
+        22,
+        1
+       ],
+       "uv": [
+        0,
+        0
+       ]
+      },
+      {
+       "origin": [
+        -0.5,
+        0,
+        -0.4
+       ],
+       "size": [
+        1,
+        4,
+        0.8
+       ],
+       "uv": [
+        8,
+        0
+       ]
+      },
+      {
+       "origin": [
+        -3.5,
+        25,
+        -1.5
+       ],
+       "size": [
+        7,
+        2,
+        3
+       ],
+       "uv": [
+        0,
+        26
+       ]
+      },
+      {
+       "origin": [
+        -1,
+        27,
+        -1
+       ],
+       "size": [
+        2,
+        8,
+        2
+       ],
+       "uv": [
+        0,
+        32
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

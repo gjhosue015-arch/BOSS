@@ -1,0 +1,74 @@
+{
+ "vharok.ambient": {
+  "subtitle": "subtitles.vharok.ambient",
+  "sounds": [
+   "vharok:vharok/ambient"
+  ]
+ },
+ "vharok.spawn": {
+  "subtitle": "subtitles.vharok.spawn",
+  "sounds": [
+   "vharok:vharok/spawn"
+  ]
+ },
+ "vharok.rumble": {
+  "sounds": [
+   "vharok:vharok/rumble"
+  ]
+ },
+ "vharok.attack": {
+  "subtitle": "subtitles.vharok.attack",
+  "sounds": [
+   "vharok:vharok/attack1",
+   "vharok:vharok/attack2"
+  ]
+ },
+ "vharok.hurt": {
+  "subtitle": "subtitles.vharok.hurt",
+  "sounds": [
+   "vharok:vharok/hurt1",
+   "vharok:vharok/hurt2"
+  ]
+ },
+ "vharok.death": {
+  "subtitle": "subtitles.vharok.death",
+  "sounds": [
+   "vharok:vharok/death"
+  ]
+ },
+ "vharok.portal": {
+  "subtitle": "subtitles.vharok.portal",
+  "sounds": [
+   "vharok:vharok/portal"
+  ]
+ },
+ "vharok.sword_warn": {
+  "subtitle": "subtitles.vharok.sword_warn",
+  "sounds": [
+   "vharok:vharok/sword_warn"
+  ]
+ },
+ "vharok.sword_impact": {
+  "subtitle": "subtitles.vharok.sword_impact",
+  "sounds": [
+   "vharok:vharok/sword_impact"
+  ]
+ },
+ "worm.bite": {
+  "sounds": [
+   "vharok:worm/bite"
+  ]
+ },
+ "katana.swing": {
+  "subtitle": "subtitles.katana.swing",
+  "sounds": [
+   "vharok:katana/swing"
+  ]
+ },
+ "katana.slash": {
+  "subtitle": "subtitles.katana.slash",
+  "sounds": [
+   "vharok:katana/slash"
+  ]
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "itemGroup.vharok": "Vharok",
+ "block.vharok.altar": "Altar Runico",
+ "item.vharok.black_katana": "Katana Umbria",
+ "item.vharok.vharok_spawn_egg": "Huevo generador de Vharok",
+ "entity.vharok.vharok": "Vharok",
+ "entity.vharok.void_worm": "Gusano del Vacio",
+ "entity.vharok.black_sword": "Espada Negra",
+ "subtitles.vharok.ambient": "Vharok murmura",
+ "subtitles.vharok.spawn": "Vharok emerge",
+ "subtitles.vharok.attack": "Vharok ataca",
+ "subtitles.vharok.hurt": "Vharok se queja",
+ "subtitles.vharok.death": "Vharok cae",
+ "subtitles.vharok.portal": "Se abre un portal",
+ "subtitles.vharok.sword_warn": "Espadas se aproximan",
+ "subtitles.vharok.sword_impact": "Espada impacta",
+ "subtitles.katana.swing": "Katana golpea",
+ "subtitles.katana.slash": "Corte morado"
+}
